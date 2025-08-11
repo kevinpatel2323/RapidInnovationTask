@@ -1,0 +1,29 @@
+Retrieval-Augmented Generation (RAG) Systems
+
+RAG systems combine the power of large language models with external knowledge retrieval to provide more accurate and up-to-date responses. Unlike traditional language models that rely solely on their training data, RAG systems can access and incorporate information from external sources.
+
+Key Components of RAG Systems:
+
+1. Document Store: A repository of documents that contains the knowledge base. This can include various types of documents such as PDFs, text files, web pages, and databases.
+
+2. Embedding Model: Converts text into numerical representations (vectors) that capture semantic meaning. Popular models include BERT, Sentence-BERT, and OpenAI embeddings.
+
+3. Vector Database: Stores document embeddings for efficient similarity search. Examples include FAISS, Pinecone, Weaviate, and Chroma.
+
+4. Retriever: Searches for relevant documents based on query similarity. Uses techniques like cosine similarity or approximate nearest neighbor search.
+
+5. Generator: A language model that generates responses based on the retrieved context. Can be models like GPT-3, GPT-4, or open-source alternatives.
+
+Advantages of RAG:
+- Reduced hallucination
+- Access to current information
+- Verifiable sources
+- Domain-specific knowledge
+- Cost-effective scaling
+
+Common Challenges:
+- Chunking strategy optimization
+- Retrieval accuracy
+- Context window limitations
+- Latency considerations
+- Maintaining coherence
